@@ -1,0 +1,48 @@
+{
+  "timestamp": "2026-07-16T12:21:47.063175+0000",
+  "flow_id": 712386167007151,
+  "in_iface": "ens34",
+  "event_type": "alert",
+  "src_ip": "192.168.88.1",
+  "src_port": 60365,
+  "dest_ip": "192.168.88.128",
+  "dest_port": 1434,
+  "proto": "TCP",
+  "ip_v": 4,
+  "pkt_src": "wire/pcap",
+  "alert": {
+    "action": "allowed",
+    "gid": 1,
+    "signature_id": 2001582,
+    "rev": 15,
+    "signature": "ET SCAN Behavioral Unusual Port 1434 traffic Potential Scan or Infection",
+    "category": "Misc activity",
+    "severity": 3,
+    "metadata": {
+      "confidence": [
+        "Medium"
+      ],
+      "created_at": [
+        "2010_07_30"
+      ],
+      "signature_severity": [
+        "Informational"
+      ],
+      "updated_at": [
+        "2019_07_26"
+      ]
+    }
+  },
+  "direction": "to_server",
+  "flow": {
+    "pkts_toserver": 2,
+    "pkts_toclient": 1,
+    "bytes_toserver": 132,
+    "bytes_toclient": 60,
+    "start": "2026-07-16T12:21:46.559081+0000",
+    "src_ip": "192.168.88.1",
+    "dest_ip": "192.168.88.128",
+    "src_port": 60365,
+    "dest_port": 1434
+  }
+}

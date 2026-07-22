@@ -1,0 +1,704 @@
+{
+  "timestamp": "2026-07-17T08:03:23.736371+0000",
+  "flow_id": 886267452068774,
+  "event_type": "alert",
+  "src_ip": "192.168.118.128",
+  "src_port": 44309,
+  "dest_ip": "192.168.88.128",
+  "dest_port": 22,
+  "proto": "TCP",
+  "ip_v": 4,
+  "pkt_src": "wire/pcap",
+  "alert": {
+    "action": "blocked",
+    "gid": 1,
+    "signature_id": 9000001,
+    "rev": 1,
+    "signature": "SSH Brute Force Attempt",
+    "category": "",
+    "severity": 3
+  },
+  "app_proto": "ssh",
+  "direction": "to_server",
+  "flow": {
+    "pkts_toserver": 6,
+    "pkts_toclient": 4,
+    "bytes_toserver": 1809,
+    "bytes_toclient": 1038,
+    "start": "2026-07-17T08:03:23.730638+0000",
+    "src_ip": "192.168.118.128",
+    "dest_ip": "192.168.88.128",
+    "src_port": 44309,
+    "dest_port": 22
+  }
+}
+{
+  "timestamp": "2026-07-17T08:03:23.736371+0000",
+  "flow_id": 886267452068774,
+  "event_type": "alert",
+  "src_ip": "192.168.118.128",
+  "src_port": 44309,
+  "dest_ip": "192.168.88.128",
+  "dest_port": 22,
+  "proto": "TCP",
+  "ip_v": 4,
+  "pkt_src": "wire/pcap",
+  "alert": {
+    "action": "blocked",
+    "gid": 1,
+    "signature_id": 9000001,
+    "rev": 1,
+    "signature": "SSH Brute Force Attempt",
+    "category": "",
+    "severity": 3
+  },
+  "app_proto": "ssh",
+  "direction": "to_server",
+  "flow": {
+    "pkts_toserver": 7,
+    "pkts_toclient": 4,
+    "bytes_toserver": 1949,
+    "bytes_toclient": 1038,
+    "start": "2026-07-17T08:03:23.730638+0000",
+    "src_ip": "192.168.118.128",
+    "dest_ip": "192.168.88.128",
+    "src_port": 44309,
+    "dest_port": 22
+  }
+}
+{
+  "timestamp": "2026-07-17T08:03:23.750460+0000",
+  "flow_id": 886267452068774,
+  "event_type": "alert",
+  "src_ip": "192.168.118.128",
+  "src_port": 44309,
+  "dest_ip": "192.168.88.128",
+  "dest_port": 22,
+  "proto": "TCP",
+  "ip_v": 4,
+  "pkt_src": "wire/pcap",
+  "alert": {
+    "action": "blocked",
+    "gid": 1,
+    "signature_id": 9000001,
+    "rev": 1,
+    "signature": "SSH Brute Force Attempt",
+    "category": "",
+    "severity": 3
+  },
+  "app_proto": "ssh",
+  "direction": "to_server",
+  "flow": {
+    "pkts_toserver": 8,
+    "pkts_toclient": 4,
+    "bytes_toserver": 2025,
+    "bytes_toclient": 1038,
+    "start": "2026-07-17T08:03:23.730638+0000",
+    "src_ip": "192.168.118.128",
+    "dest_ip": "192.168.88.128",
+    "src_port": 44309,
+    "dest_port": 22
+  }
+}
+{
+  "timestamp": "2026-07-17T08:03:23.958746+0000",
+  "flow_id": 886267452068774,
+  "event_type": "alert",
+  "src_ip": "192.168.118.128",
+  "src_port": 44309,
+  "dest_ip": "192.168.88.128",
+  "dest_port": 22,
+  "proto": "TCP",
+  "ip_v": 4,
+  "pkt_src": "wire/pcap",
+  "alert": {
+    "action": "blocked",
+    "gid": 1,
+    "signature_id": 9000001,
+    "rev": 1,
+    "signature": "SSH Brute Force Attempt",
+    "category": "",
+    "severity": 3
+  },
+  "app_proto": "ssh",
+  "direction": "to_server",
+  "flow": {
+    "pkts_toserver": 9,
+    "pkts_toclient": 4,
+    "bytes_toserver": 3525,
+    "bytes_toclient": 1038,
+    "start": "2026-07-17T08:03:23.730638+0000",
+    "src_ip": "192.168.118.128",
+    "dest_ip": "192.168.88.128",
+    "src_port": 44309,
+    "dest_port": 22
+  }
+}
+{
+  "timestamp": "2026-07-17T08:03:24.371254+0000",
+  "flow_id": 886267452068774,
+  "event_type": "alert",
+  "src_ip": "192.168.118.128",
+  "src_port": 44309,
+  "dest_ip": "192.168.88.128",
+  "dest_port": 22,
+  "proto": "TCP",
+  "ip_v": 4,
+  "pkt_src": "wire/pcap",
+  "alert": {
+    "action": "blocked",
+    "gid": 1,
+    "signature_id": 9000001,
+    "rev": 1,
+    "signature": "SSH Brute Force Attempt",
+    "category": "",
+    "severity": 3
+  },
+  "app_proto": "ssh",
+  "direction": "to_server",
+  "flow": {
+    "pkts_toserver": 10,
+    "pkts_toclient": 4,
+    "bytes_toserver": 5025,
+    "bytes_toclient": 1038,
+    "start": "2026-07-17T08:03:23.730638+0000",
+    "src_ip": "192.168.118.128",
+    "dest_ip": "192.168.88.128",
+    "src_port": 44309,
+    "dest_port": 22
+  }
+}
+{
+  "timestamp": "2026-07-17T08:03:25.202943+0000",
+  "flow_id": 886267452068774,
+  "event_type": "alert",
+  "src_ip": "192.168.118.128",
+  "src_port": 44309,
+  "dest_ip": "192.168.88.128",
+  "dest_port": 22,
+  "proto": "TCP",
+  "ip_v": 4,
+  "pkt_src": "wire/pcap",
+  "alert": {
+    "action": "blocked",
+    "gid": 1,
+    "signature_id": 9000001,
+    "rev": 1,
+    "signature": "SSH Brute Force Attempt",
+    "category": "",
+    "severity": 3
+  },
+  "app_proto": "ssh",
+  "direction": "to_server",
+  "flow": {
+    "pkts_toserver": 11,
+    "pkts_toclient": 4,
+    "bytes_toserver": 6525,
+    "bytes_toclient": 1038,
+    "start": "2026-07-17T08:03:23.730638+0000",
+    "src_ip": "192.168.118.128",
+    "dest_ip": "192.168.88.128",
+    "src_port": 44309,
+    "dest_port": 22
+  }
+}
+{
+  "timestamp": "2026-07-17T08:03:26.866448+0000",
+  "flow_id": 886267452068774,
+  "event_type": "alert",
+  "src_ip": "192.168.118.128",
+  "src_port": 44309,
+  "dest_ip": "192.168.88.128",
+  "dest_port": 22,
+  "proto": "TCP",
+  "ip_v": 4,
+  "pkt_src": "wire/pcap",
+  "alert": {
+    "action": "blocked",
+    "gid": 1,
+    "signature_id": 9000001,
+    "rev": 1,
+    "signature": "SSH Brute Force Attempt",
+    "category": "",
+    "severity": 3
+  },
+  "app_proto": "ssh",
+  "direction": "to_server",
+  "flow": {
+    "pkts_toserver": 12,
+    "pkts_toclient": 4,
+    "bytes_toserver": 8025,
+    "bytes_toclient": 1038,
+    "start": "2026-07-17T08:03:23.730638+0000",
+    "src_ip": "192.168.118.128",
+    "dest_ip": "192.168.88.128",
+    "src_port": 44309,
+    "dest_port": 22
+  }
+}
+{
+  "timestamp": "2026-07-17T08:03:30.258339+0000",
+  "flow_id": 886267452068774,
+  "event_type": "alert",
+  "src_ip": "192.168.118.128",
+  "src_port": 44309,
+  "dest_ip": "192.168.88.128",
+  "dest_port": 22,
+  "proto": "TCP",
+  "ip_v": 4,
+  "pkt_src": "wire/pcap",
+  "alert": {
+    "action": "blocked",
+    "gid": 1,
+    "signature_id": 9000001,
+    "rev": 1,
+    "signature": "SSH Brute Force Attempt",
+    "category": "",
+    "severity": 3
+  },
+  "app_proto": "ssh",
+  "direction": "to_server",
+  "flow": {
+    "pkts_toserver": 13,
+    "pkts_toclient": 4,
+    "bytes_toserver": 9525,
+    "bytes_toclient": 1038,
+    "start": "2026-07-17T08:03:23.730638+0000",
+    "src_ip": "192.168.118.128",
+    "dest_ip": "192.168.88.128",
+    "src_port": 44309,
+    "dest_port": 22
+  }
+}
+{
+  "timestamp": "2026-07-17T08:03:36.913804+0000",
+  "flow_id": 886267452068774,
+  "event_type": "alert",
+  "src_ip": "192.168.118.128",
+  "src_port": 44309,
+  "dest_ip": "192.168.88.128",
+  "dest_port": 22,
+  "proto": "TCP",
+  "ip_v": 4,
+  "pkt_src": "wire/pcap",
+  "alert": {
+    "action": "blocked",
+    "gid": 1,
+    "signature_id": 9000001,
+    "rev": 1,
+    "signature": "SSH Brute Force Attempt",
+    "category": "",
+    "severity": 3
+  },
+  "app_proto": "ssh",
+  "direction": "to_server",
+  "flow": {
+    "pkts_toserver": 14,
+    "pkts_toclient": 4,
+    "bytes_toserver": 11025,
+    "bytes_toclient": 1038,
+    "start": "2026-07-17T08:03:23.730638+0000",
+    "src_ip": "192.168.118.128",
+    "dest_ip": "192.168.88.128",
+    "src_port": 44309,
+    "dest_port": 22
+  }
+}
+{
+  "timestamp": "2026-07-17T08:03:50.224633+0000",
+  "flow_id": 886267452068774,
+  "event_type": "alert",
+  "src_ip": "192.168.118.128",
+  "src_port": 44309,
+  "dest_ip": "192.168.88.128",
+  "dest_port": 22,
+  "proto": "TCP",
+  "ip_v": 4,
+  "pkt_src": "wire/pcap",
+  "alert": {
+    "action": "blocked",
+    "gid": 1,
+    "signature_id": 9000001,
+    "rev": 1,
+    "signature": "SSH Brute Force Attempt",
+    "category": "",
+    "severity": 3
+  },
+  "app_proto": "ssh",
+  "direction": "to_server",
+  "flow": {
+    "pkts_toserver": 15,
+    "pkts_toclient": 4,
+    "bytes_toserver": 12525,
+    "bytes_toclient": 1038,
+    "start": "2026-07-17T08:03:23.730638+0000",
+    "src_ip": "192.168.118.128",
+    "dest_ip": "192.168.88.128",
+    "src_port": 44309,
+    "dest_port": 22
+  }
+}
+{
+  "timestamp": "2026-07-17T08:03:53.730364+0000",
+  "flow_id": 322141694964306,
+  "event_type": "alert",
+  "src_ip": "192.168.118.128",
+  "src_port": 33969,
+  "dest_ip": "192.168.88.128",
+  "dest_port": 22,
+  "proto": "TCP",
+  "ip_v": 4,
+  "pkt_src": "wire/pcap",
+  "alert": {
+    "action": "blocked",
+    "gid": 1,
+    "signature_id": 9000001,
+    "rev": 1,
+    "signature": "SSH Brute Force Attempt",
+    "category": "",
+    "severity": 3
+  },
+  "direction": "to_server",
+  "flow": {
+    "pkts_toserver": 1,
+    "pkts_toclient": 0,
+    "bytes_toserver": 60,
+    "bytes_toclient": 0,
+    "start": "2026-07-17T08:03:53.730364+0000",
+    "src_ip": "192.168.118.128",
+    "dest_ip": "192.168.88.128",
+    "src_port": 33969,
+    "dest_port": 22
+  }
+}
+{
+  "timestamp": "2026-07-17T08:03:54.736179+0000",
+  "flow_id": 322141694964306,
+  "event_type": "alert",
+  "src_ip": "192.168.118.128",
+  "src_port": 33969,
+  "dest_ip": "192.168.88.128",
+  "dest_port": 22,
+  "proto": "TCP",
+  "ip_v": 4,
+  "pkt_src": "wire/pcap",
+  "alert": {
+    "action": "blocked",
+    "gid": 1,
+    "signature_id": 9000001,
+    "rev": 1,
+    "signature": "SSH Brute Force Attempt",
+    "category": "",
+    "severity": 3
+  },
+  "direction": "to_server",
+  "flow": {
+    "pkts_toserver": 2,
+    "pkts_toclient": 0,
+    "bytes_toserver": 120,
+    "bytes_toclient": 0,
+    "start": "2026-07-17T08:03:53.730364+0000",
+    "src_ip": "192.168.118.128",
+    "dest_ip": "192.168.88.128",
+    "src_port": 33969,
+    "dest_port": 22
+  }
+}
+{
+  "timestamp": "2026-07-17T08:03:55.759877+0000",
+  "flow_id": 322141694964306,
+  "event_type": "alert",
+  "src_ip": "192.168.118.128",
+  "src_port": 33969,
+  "dest_ip": "192.168.88.128",
+  "dest_port": 22,
+  "proto": "TCP",
+  "ip_v": 4,
+  "pkt_src": "wire/pcap",
+  "alert": {
+    "action": "blocked",
+    "gid": 1,
+    "signature_id": 9000001,
+    "rev": 1,
+    "signature": "SSH Brute Force Attempt",
+    "category": "",
+    "severity": 3
+  },
+  "direction": "to_server",
+  "flow": {
+    "pkts_toserver": 3,
+    "pkts_toclient": 0,
+    "bytes_toserver": 180,
+    "bytes_toclient": 0,
+    "start": "2026-07-17T08:03:53.730364+0000",
+    "src_ip": "192.168.118.128",
+    "dest_ip": "192.168.88.128",
+    "src_port": 33969,
+    "dest_port": 22
+  }
+}
+{
+  "timestamp": "2026-07-17T08:03:56.783700+0000",
+  "flow_id": 322141694964306,
+  "event_type": "alert",
+  "src_ip": "192.168.118.128",
+  "src_port": 33969,
+  "dest_ip": "192.168.88.128",
+  "dest_port": 22,
+  "proto": "TCP",
+  "ip_v": 4,
+  "pkt_src": "wire/pcap",
+  "alert": {
+    "action": "blocked",
+    "gid": 1,
+    "signature_id": 9000001,
+    "rev": 1,
+    "signature": "SSH Brute Force Attempt",
+    "category": "",
+    "severity": 3
+  },
+  "direction": "to_server",
+  "flow": {
+    "pkts_toserver": 4,
+    "pkts_toclient": 0,
+    "bytes_toserver": 240,
+    "bytes_toclient": 0,
+    "start": "2026-07-17T08:03:53.730364+0000",
+    "src_ip": "192.168.118.128",
+    "dest_ip": "192.168.88.128",
+    "src_port": 33969,
+    "dest_port": 22
+  }
+}
+{
+  "timestamp": "2026-07-17T08:03:57.807780+0000",
+  "flow_id": 322141694964306,
+  "event_type": "alert",
+  "src_ip": "192.168.118.128",
+  "src_port": 33969,
+  "dest_ip": "192.168.88.128",
+  "dest_port": 22,
+  "proto": "TCP",
+  "ip_v": 4,
+  "pkt_src": "wire/pcap",
+  "alert": {
+    "action": "blocked",
+    "gid": 1,
+    "signature_id": 9000001,
+    "rev": 1,
+    "signature": "SSH Brute Force Attempt",
+    "category": "",
+    "severity": 3
+  },
+  "direction": "to_server",
+  "flow": {
+    "pkts_toserver": 5,
+    "pkts_toclient": 0,
+    "bytes_toserver": 300,
+    "bytes_toclient": 0,
+    "start": "2026-07-17T08:03:53.730364+0000",
+    "src_ip": "192.168.118.128",
+    "dest_ip": "192.168.88.128",
+    "src_port": 33969,
+    "dest_port": 22
+  }
+}
+{
+  "timestamp": "2026-07-17T08:03:58.733842+0000",
+  "flow_id": 1744453588342961,
+  "event_type": "alert",
+  "src_ip": "192.168.118.128",
+  "src_port": 42207,
+  "dest_ip": "192.168.88.128",
+  "dest_port": 22,
+  "proto": "TCP",
+  "ip_v": 4,
+  "pkt_src": "wire/pcap",
+  "alert": {
+    "action": "blocked",
+    "gid": 1,
+    "signature_id": 9000001,
+    "rev": 1,
+    "signature": "SSH Brute Force Attempt",
+    "category": "",
+    "severity": 3
+  },
+  "direction": "to_server",
+  "flow": {
+    "pkts_toserver": 1,
+    "pkts_toclient": 0,
+    "bytes_toserver": 60,
+    "bytes_toclient": 0,
+    "start": "2026-07-17T08:03:58.733842+0000",
+    "src_ip": "192.168.118.128",
+    "dest_ip": "192.168.88.128",
+    "src_port": 42207,
+    "dest_port": 22
+  }
+}
+{
+  "timestamp": "2026-07-17T08:03:59.759992+0000",
+  "flow_id": 1744453588342961,
+  "event_type": "alert",
+  "src_ip": "192.168.118.128",
+  "src_port": 42207,
+  "dest_ip": "192.168.88.128",
+  "dest_port": 22,
+  "proto": "TCP",
+  "ip_v": 4,
+  "pkt_src": "wire/pcap",
+  "alert": {
+    "action": "blocked",
+    "gid": 1,
+    "signature_id": 9000001,
+    "rev": 1,
+    "signature": "SSH Brute Force Attempt",
+    "category": "",
+    "severity": 3
+  },
+  "direction": "to_server",
+  "flow": {
+    "pkts_toserver": 2,
+    "pkts_toclient": 0,
+    "bytes_toserver": 120,
+    "bytes_toclient": 0,
+    "start": "2026-07-17T08:03:58.733842+0000",
+    "src_ip": "192.168.118.128",
+    "dest_ip": "192.168.88.128",
+    "src_port": 42207,
+    "dest_port": 22
+  }
+}
+{
+  "timestamp": "2026-07-17T08:04:00.783624+0000",
+  "flow_id": 1744453588342961,
+  "event_type": "alert",
+  "src_ip": "192.168.118.128",
+  "src_port": 42207,
+  "dest_ip": "192.168.88.128",
+  "dest_port": 22,
+  "proto": "TCP",
+  "ip_v": 4,
+  "pkt_src": "wire/pcap",
+  "alert": {
+    "action": "blocked",
+    "gid": 1,
+    "signature_id": 9000001,
+    "rev": 1,
+    "signature": "SSH Brute Force Attempt",
+    "category": "",
+    "severity": 3
+  },
+  "direction": "to_server",
+  "flow": {
+    "pkts_toserver": 3,
+    "pkts_toclient": 0,
+    "bytes_toserver": 180,
+    "bytes_toclient": 0,
+    "start": "2026-07-17T08:03:58.733842+0000",
+    "src_ip": "192.168.118.128",
+    "dest_ip": "192.168.88.128",
+    "src_port": 42207,
+    "dest_port": 22
+  }
+}
+{
+  "timestamp": "2026-07-17T08:04:01.807688+0000",
+  "flow_id": 1744453588342961,
+  "event_type": "alert",
+  "src_ip": "192.168.118.128",
+  "src_port": 42207,
+  "dest_ip": "192.168.88.128",
+  "dest_port": 22,
+  "proto": "TCP",
+  "ip_v": 4,
+  "pkt_src": "wire/pcap",
+  "alert": {
+    "action": "blocked",
+    "gid": 1,
+    "signature_id": 9000001,
+    "rev": 1,
+    "signature": "SSH Brute Force Attempt",
+    "category": "",
+    "severity": 3
+  },
+  "direction": "to_server",
+  "flow": {
+    "pkts_toserver": 4,
+    "pkts_toclient": 0,
+    "bytes_toserver": 240,
+    "bytes_toclient": 0,
+    "start": "2026-07-17T08:03:58.733842+0000",
+    "src_ip": "192.168.118.128",
+    "dest_ip": "192.168.88.128",
+    "src_port": 42207,
+    "dest_port": 22
+  }
+}
+{
+  "timestamp": "2026-07-17T08:04:02.832149+0000",
+  "flow_id": 1744453588342961,
+  "event_type": "alert",
+  "src_ip": "192.168.118.128",
+  "src_port": 42207,
+  "dest_ip": "192.168.88.128",
+  "dest_port": 22,
+  "proto": "TCP",
+  "ip_v": 4,
+  "pkt_src": "wire/pcap",
+  "alert": {
+    "action": "blocked",
+    "gid": 1,
+    "signature_id": 9000001,
+    "rev": 1,
+    "signature": "SSH Brute Force Attempt",
+    "category": "",
+    "severity": 3
+  },
+  "direction": "to_server",
+  "flow": {
+    "pkts_toserver": 5,
+    "pkts_toclient": 0,
+    "bytes_toserver": 300,
+    "bytes_toclient": 0,
+    "start": "2026-07-17T08:03:58.733842+0000",
+    "src_ip": "192.168.118.128",
+    "dest_ip": "192.168.88.128",
+    "src_port": 42207,
+    "dest_port": 22
+  }
+}
+{
+  "timestamp": "2026-07-17T08:04:18.382276+0000",
+  "flow_id": 886267452068774,
+  "event_type": "alert",
+  "src_ip": "192.168.118.128",
+  "src_port": 44309,
+  "dest_ip": "192.168.88.128",
+  "dest_port": 22,
+  "proto": "TCP",
+  "ip_v": 4,
+  "pkt_src": "wire/pcap",
+  "alert": {
+    "action": "blocked",
+    "gid": 1,
+    "signature_id": 9000001,
+    "rev": 1,
+    "signature": "SSH Brute Force Attempt",
+    "category": "",
+    "severity": 3
+  },
+  "app_proto": "ssh",
+  "direction": "to_server",
+  "flow": {
+    "pkts_toserver": 16,
+    "pkts_toclient": 4,
+    "bytes_toserver": 14025,
+    "bytes_toclient": 1038,
+    "start": "2026-07-17T08:03:23.730638+0000",
+    "src_ip": "192.168.118.128",
+    "dest_ip": "192.168.88.128",
+    "src_port": 44309,
+    "dest_port": 22
+  }
+}
